@@ -1,0 +1,19 @@
+﻿LICENCIA DE USO DE GYMFIT MANAGER 1.0
+
+Copyright (c) 2026 Francisco Javier Saravia Ogazón
+
+GymFit Manager es un proyecto educativo realizado como tarea del ciclo
+de Desarrollo de Aplicaciones Multiplataforma (DAM) en el centro MEDAC.
+
+1. Se concede permiso para instalar y usar este programa en los equipos de
+   recepción de la cadena GymFit para dar de alta a socios.
+
+2. Se permite copiar y distribuir el programa sin cambios, siempre que se
+   mantenga este aviso de licencia.
+
+3. El programa se entrega "tal cual", sin garantía de ningun tipo. El autor
+   no se hace responsable de los daños o pérdidas de datos que pueda causar
+   su uso.
+
+4. Al pulsar "Acepto el acuerdo" en el asistente de instalacion declaras
+   que has leido y aceptas estas condiciones.
