@@ -1,5 +1,5 @@
 ; Script de Inno Setup para GymFit Manager
-; Se abre con Inno Setup Compiler y se compila con Build > Compile (F9).
+; Se abre con Inno Setup Compiler y se compila con Build > Compile (Ctrl+F9; F9 tambien ejecuta el instalador).
 ; Las rutas son relativas a la carpeta de este fichero (installer\inno).
 ; Antes hay que tener hechos: el JAR firmado y el .exe de Launch4j.
 
