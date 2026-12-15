@@ -1,0 +1,139 @@
+/*
+ * Paleta de 4 colores:
+ *   #3A3F45  gris oscuro  -> títulos, botón principal, barra de menús
+ *   #FFFFFF  blanco       -> fondo de las tarjetas
+ *   #EEF1F5  gris claro   -> fondo de la ventana
+ *   #C62828  rojo         -> SOLO errores y acciones peligrosas
+ * Texto en #1E1E1E (casi negro) para que haya buen contraste.
+ * Tipografía: Segoe UI (la de Windows) y si no, la del sistema. Tamaño 14px.
+ */
+
+.root {
+    -fx-font-family: "Segoe UI", "System";
+    -fx-font-size: 14px;
+    -fx-background-color: #EEF1F5;
+    -fx-text-fill: #1E1E1E;
+}
+
+.label {
+    -fx-text-fill: #1E1E1E;
+}
+
+/* ---------- Menú y barra de herramientas ---------- */
+.menu-bar {
+    -fx-background-color: #3A3F45;
+}
+
+.menu-bar > .container > .menu-button > .label {
+    -fx-text-fill: #FFFFFF;
+}
+
+.barra-herramientas {
+    -fx-background-color: #FFFFFF;
+    -fx-border-color: transparent transparent #D5DAE1 transparent;
+    -fx-spacing: 6;
+}
+
+.barra-herramientas .button {
+    -fx-background-color: transparent;
+    -fx-font-size: 12px;
+    -fx-min-width: 64px;
+}
+
+.barra-herramientas .button:hover {
+    -fx-background-color: #EEF1F5;
+}
+
+.icono {
+    -fx-fill: transparent;
+    -fx-stroke: #3A3F45;
+    -fx-stroke-width: 2;
+    -fx-stroke-line-cap: round;
+    -fx-stroke-line-join: round;
+}
+
+/* ---------- Tarjetas (formulario y tabla) ---------- */
+.tarjeta {
+    -fx-background-color: #FFFFFF;
+    -fx-background-radius: 8;
+    -fx-border-color: #D5DAE1;
+    -fx-border-radius: 8;
+    -fx-padding: 20;
+}
+
+.titulo {
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #3A3F45;
+}
+
+.texto-ayuda {
+    -fx-font-size: 12px;
+    -fx-text-fill: #555555;
+}
+
+/* ---------- Botones ---------- */
+.boton-principal {
+    -fx-background-color: #3A3F45;
+    -fx-text-fill: #FFFFFF;
+    -fx-font-weight: bold;
+    -fx-padding: 8 20 8 20;
+}
+
+.boton-principal:hover {
+    -fx-background-color: #555B63;
+}
+
+.boton-peligro {
+    -fx-background-color: transparent;
+    -fx-border-color: #C62828;
+    -fx-border-radius: 4;
+    -fx-text-fill: #C62828;
+}
+
+.item-peligro > .label {
+    -fx-text-fill: #C62828;
+}
+
+/* ---------- Mensaje de error ---------- */
+.mensaje-error {
+    -fx-background-color: #FDECEA;
+    -fx-border-color: #C62828;
+    -fx-border-radius: 4;
+    -fx-background-radius: 4;
+    -fx-padding: 10;
+    -fx-alignment: center-left;
+}
+
+.mensaje-error .label {
+    -fx-text-fill: #8E1B1B;
+}
+
+.icono-error {
+    -fx-fill: transparent;
+    -fx-stroke: #C62828;
+    -fx-stroke-width: 2;
+    -fx-stroke-line-join: round;
+}
+
+/* Campo marcado cuando tiene un error */
+.campo-error {
+    -fx-border-color: #C62828;
+    -fx-border-radius: 3;
+}
+
+/* ---------- Tabla ---------- */
+.table-view .column-header .label {
+    -fx-font-weight: bold;
+    -fx-text-fill: #3A3F45;
+}
+
+/* ---------- Barra de estado ---------- */
+.barra-estado {
+    -fx-background-color: #3A3F45;
+}
+
+.barra-estado .label {
+    -fx-text-fill: #FFFFFF;
+    -fx-font-size: 12px;
+}

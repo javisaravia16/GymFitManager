@@ -1,0 +1,20 @@
+# Compilación
+target/
+out/
+
+# IntelliJ
+.idea/
+*.iml
+
+# Firma: NUNCA subir el keystore ni contraseñas
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.pass
+*password*
+
+# Instaladores y ejecutables: van a GitHub Releases, no al repositorio
+*.exe
+*.deb
+dist/instalador/
