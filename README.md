@@ -9,21 +9,8 @@ Tarea de distribución de **GymFit Manager**, la aplicación de alta de socios q
 
 | Qué | Enlace |
 |-----|--------|
-| Instalador para Windows (`GymFitManager-1.0-setup.exe`) | **⚠ PENDIENTE: pegar aquí el enlace de GitHub Releases** |
-| Paquete Linux (`gymfit-manager_1.0_all.deb`) | **⚠ PENDIENTE: pegar aquí el enlace de GitHub Releases** |
+| Instalador para Windows (`GymFitManager-1.0-setup.exe`) | [Descargar desde GitHub Releases](https://github.com/javisaravia16/GymFitManager/releases/download/v1.0/GymFitManager-1.0-setup.exe) |
 | JAR firmado | [`dist/jar-firmado/gymfit-manager-1.0-signed.jar`](dist/jar-firmado/) |
-
-> ⚠ **PENDIENTE (borrar este bloque al terminar):** el JAR firmado, las capturas, el enlace de descarga y la prueba en el equipo limpio hay que hacerlos en Windows. Marco lo que ya está hecho:
->
-> - [x] Proyecto, `Launcher` y `pom.xml` con `maven-shade-plugin`
-> - [x] Scripts de firma con `jarsigner`
-> - [x] Configuración de Launch4j y script de Inno Setup
-> - [x] Script del paquete DEB y alternativa con `checkinstall`
-> - [ ] Generar el JAR (`mvn clean package`) y firmarlo
-> - [ ] Generar el `.exe` con Launch4j
-> - [ ] Compilar el instalador con Inno Setup
-> - [ ] Subir el instalador a GitHub Releases y pegar el enlace arriba
-> - [ ] Instalarlo en un equipo limpio o máquina virtual y hacer las capturas
 
 ## 1. JAR ejecutable
 
@@ -101,7 +88,7 @@ Qué hace el script:
 
 ## 5. Paquete Linux (DEB)
 
-Como tengo Linux, genero el `.deb` con `dpkg-deb` (script `installer/deb/crear-deb.sh`):
+El `.deb` se genera en Linux con `dpkg-deb` (script `installer/deb/crear-deb.sh`):
 
 ```
 ./installer/deb/crear-deb.sh
@@ -126,7 +113,7 @@ La aplicación se instala en `/opt/gymfit-manager`, con el comando `gymfit-manag
 
 ## 6. Distribución y prueba
 
-El instalador se publica en **GitHub Releases** (*Releases → Draft a new release*, etiqueta `v1.0`, adjuntando `GymFitManager-1.0-setup.exe` y el `.deb`), y el enlace está arriba, en *Descarga*.
+El instalador se publica en **GitHub Releases** (*Releases → Draft a new release*, etiqueta `v1.0`, adjuntando `GymFitManager-1.0-setup.exe`), y el enlace está arriba, en *Descarga*.
 
 Pruebas en un equipo limpio (máquina virtual):
 
