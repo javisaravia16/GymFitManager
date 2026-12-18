@@ -130,8 +130,6 @@ El instalador se publica en **GitHub Releases** (*Releases → Draft a new relea
 
 Pruebas en un equipo limpio (máquina virtual):
 
-**⚠ PENDIENTE: capturas (guardarlas en `capturas/` y enlazarlas aquí)**
-
 | Captura | Qué se ve |
 |---------|-----------|
 | `capturas/01-licencia.png` | Asistente: página de la licencia |
@@ -139,6 +137,26 @@ Pruebas en un equipo limpio (máquina virtual):
 | `capturas/03-progreso.png` | Asistente: barra de progreso |
 | `capturas/04-arranca.png` | La aplicación arrancando tras instalar |
 | `capturas/05-desinstalar.png` | Desinstalación desde *Configuración → Aplicaciones* |
+
+**1. Licencia**
+
+![Página de la licencia](capturas/01-licencia.png)
+
+**2. Ruta de instalación (`C:\Program Files\GymFit Manager`)**
+
+![Elección de la ruta](capturas/02-ruta.png)
+
+**3. Progreso de la instalación**
+
+![Barra de progreso](capturas/03-progreso.png)
+
+**4. La aplicación arrancando tras instalar**
+
+![GymFit Manager en marcha](capturas/04-arranca.png)
+
+**5. Desinstalación desde Configuración → Aplicaciones**
+
+![Desinstalar GymFit Manager](capturas/05-desinstalar.png)
 
 ## Estructura del repositorio
 
